@@ -25,5 +25,5 @@ jobs:
         run: ruff format --check .
       - name: Tests
         run: pytest -q
-      - name: Samples are reproducible
+      - name: Sample generator runs
         run: python scripts/make_samples.py
