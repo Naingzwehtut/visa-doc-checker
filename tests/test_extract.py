@@ -48,7 +48,7 @@ def test_pdf_block_is_document():
 
 
 def test_text_block_is_plain_text_document():
-    block = content_block("Name: Maya".encode(), "text/plain")
+    block = content_block(b"Name: Maya", "text/plain")
     assert block["source"] == {"type": "text", "media_type": "text/plain", "data": "Name: Maya"}
 
 
