@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visa Document Checker</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Visa Document Checker</h1>
+    <p class="tagline">Upload your documents and find problems before the embassy does.</p>
+  </header>
+  <main>
+    <form id="form" class="panel">
+      <label for="visa">Visa</label>
+      <select id="visa" name="visa"></select>
+
+      <label class="drop" id="drop">
+        <input type="file" id="files" name="files" multiple accept=".pdf,.png,.jpg,.jpeg,.webp,.txt">
+        <span>Drop your passport, bank statement and employment letter here, or click to choose files.</span>
+      </label>
+      <ul id="file-list" class="file-list"></ul>
+
+      <button type="submit" id="submit">Check documents</button>
+      <p class="privacy">Files are processed in memory and never stored. Passport numbers are masked.</p>
+    </form>
+
+    <section id="result" class="panel hidden" aria-live="polite"></section>
+  </main>
+  <footer id="disclaimer"></footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
