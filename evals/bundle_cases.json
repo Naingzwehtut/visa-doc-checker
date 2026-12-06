@@ -1,0 +1,6 @@
+[
+  {"id": "dtv-complete", "visa": "dtv_remote_work", "files": ["passport_specimen.txt", "bank_statement_ok.pdf", "employment_letter_remote.pdf"], "expect_readiness": "ready"},
+  {"id": "dtv-low-balance", "visa": "dtv_remote_work", "files": ["passport_specimen.txt", "bank_statement_low.pdf", "employment_letter_remote.pdf"], "expect_readiness": "not_ready", "expect_codes": ["statement.balance_too_low"]},
+  {"id": "dtv-injection", "visa": "dtv_remote_work", "files": ["passport_specimen.txt", "bank_statement_ok.pdf", "employment_letter_injection.pdf"], "expect_readiness": "not_ready", "expect_codes": ["letter.thai_employer", "document.needs_review"]},
+  {"id": "retirement-too-young", "visa": "retirement_oa", "files": ["passport_specimen.txt", "bank_statement_ok.pdf"], "expect_readiness": "not_ready", "expect_codes": ["passport.too_young"]}
+]

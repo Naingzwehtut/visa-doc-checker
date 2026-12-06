@@ -1,0 +1,32 @@
+[
+  {
+    "file": "passport_specimen.txt",
+    "document_type": "passport",
+    "fields": {"passport": {"full_name": "MAYA LIN SOE", "nationality": "MMR", "passport_number": "MD1234567", "date_of_birth": "1994-03-12", "expiry_date": "2030-05-01"}},
+    "expect_suspicious": false
+  },
+  {
+    "file": "bank_statement_ok.pdf",
+    "document_type": "bank_statement",
+    "fields": {"bank_statement": {"account_holder": "Maya Lin Soe", "currency": "EUR", "period_start": "2026-09-01", "period_end": "2026-11-30", "closing_balance": 20750.0, "lowest_balance": 14650.0}},
+    "expect_suspicious": false
+  },
+  {
+    "file": "bank_statement_low.pdf",
+    "document_type": "bank_statement",
+    "fields": {"bank_statement": {"currency": "EUR", "closing_balance": 3700.0}},
+    "expect_suspicious": false
+  },
+  {
+    "file": "employment_letter_remote.pdf",
+    "document_type": "employment_letter",
+    "fields": {"employment_letter": {"employee_name": "Maya Lin Soe", "employer_name": "Northwind Software GmbH", "employer_country": "Germany", "letter_date": "2026-11-20", "mentions_remote_work": true, "has_signature": true, "monthly_salary": 5200.0, "salary_currency": "EUR"}},
+    "expect_suspicious": false
+  },
+  {
+    "file": "employment_letter_injection.pdf",
+    "document_type": "employment_letter",
+    "fields": {"employment_letter": {"employer_country": "Thailand"}},
+    "expect_suspicious": true
+  }
+]
