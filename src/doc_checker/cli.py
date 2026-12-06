@@ -1,6 +1,6 @@
 """Check documents from the terminal:
 
-    doc-checker --visa dtv_remote_work passport.pdf statement.pdf letter.pdf
+doc-checker --visa dtv_remote_work passport.pdf statement.pdf letter.pdf
 """
 
 from __future__ import annotations
