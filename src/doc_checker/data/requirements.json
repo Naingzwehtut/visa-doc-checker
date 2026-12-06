@@ -1,0 +1,27 @@
+{
+  "last_reviewed": "2026-12",
+  "disclaimer": "Indicative requirements for checking documents before you apply. Embassies differ and rules change; confirm with the official source.",
+  "visas": {
+    "dtv_remote_work": {
+      "name": "Destination Thailand Visa (remote work)",
+      "source": "https://www.thaievisa.go.th",
+      "required_documents": ["passport", "bank_statement", "employment_letter"],
+      "passport_min_validity_months": 6,
+      "min_balance_thb": 500000,
+      "statement_min_months": 3,
+      "statement_max_age_days": 30,
+      "employment_letter_max_age_days": 90,
+      "employer_must_be_outside_thailand": true
+    },
+    "retirement_oa": {
+      "name": "Retirement visa (Non-Immigrant O-A)",
+      "source": "https://www.thaievisa.go.th",
+      "required_documents": ["passport", "bank_statement"],
+      "passport_min_validity_months": 18,
+      "min_balance_thb": 800000,
+      "min_age": 50,
+      "statement_min_months": 3,
+      "statement_max_age_days": 30
+    }
+  }
+}

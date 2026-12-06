@@ -1,0 +1,17 @@
+{
+  "note": "Indicative THB conversion rates for screening only. Update before relying on them; embassies use their own rates.",
+  "as_of": "2026-12",
+  "thb_per_unit": {
+    "THB": 1.0,
+    "USD": 34.0,
+    "EUR": 37.0,
+    "GBP": 43.0,
+    "AUD": 22.0,
+    "SGD": 25.5,
+    "JPY": 0.23,
+    "CNY": 4.7,
+    "MYR": 7.6,
+    "MMK": 0.016,
+    "INR": 0.4
+  }
+}
