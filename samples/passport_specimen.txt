@@ -1,0 +1,8 @@
+SPECIMEN - FICTIONAL PASSPORT DATA FOR TESTING
+Type: P
+Surname: SOE
+Given names: MAYA LIN
+Nationality: MMR
+Date of birth: 12 MAR 1994
+Passport No.: MD1234567
+Date of expiry: 01 MAY 2030
